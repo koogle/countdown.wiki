@@ -1,5 +1,3 @@
-# Privacy Policy
-
 **Last Updated: November 26, 2024**
 
 ## Overview
